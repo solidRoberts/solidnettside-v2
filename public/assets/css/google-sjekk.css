@@ -1,0 +1,57 @@
+/* Google-sjekken (seksjonen googlesjekk + resultatet fra js/google-sjekk.js). Bruker designets variabler
+   (--tekst, --flate, --linje, --feil, --overskrift …) og definerer ingen nye flater. */
+.gs{--gs-bra:#1F6B3A;max-width:760px}
+.gs-skjema{padding:24px;background:var(--flate);border:1px solid var(--linje)}
+.gs-skjema .knapp{margin-top:20px}
+.gs-navnfelt{position:relative}
+.gs-hjelp{margin:6px 0 0;font-size:.95rem;color:var(--tekst-dempet);min-height:1.2em}
+.gs-valgfri{font-weight:400;color:var(--tekst-dempet)}
+.gs-treff{list-style:none;margin:6px 0 0;padding:0;border:1px solid var(--feltkant);background:#fff}
+.gs-treff li+li{border-top:1px solid var(--linje)}
+.gs-treff button{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;padding:10px 12px;cursor:pointer}
+.gs-treff button:hover,.gs-treff button:focus-visible{background:var(--bakgrunn)}
+.gs-treff small{display:block;color:var(--tekst-dempet);font-size:.875rem}
+.gs-feil{margin:12px 0 0;color:var(--feil);font-weight:600}
+.gs-feil:empty{display:none}
+.gs-personvern{margin:16px 0 0;font-size:.95rem;color:var(--tekst-dempet)}
+
+.gs-resultat{margin-top:40px}
+.gs-tittel{font-size:clamp(1.5rem,1.2rem + 1.5vw,2rem);line-height:1.2}
+.gs-tittel:focus{outline:none}
+.gs-oppsummering{color:var(--tekst-dempet);margin:12px 0 24px}
+.gs-svakest{margin:0 0 24px;padding:20px 24px;border:2px solid var(--feil);background:var(--flate)}
+.gs-svakest--bra{border-color:var(--gs-bra);font-weight:600}
+.gs-svakest-merke{margin:0 0 4px;font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--feil)}
+.gs-svakest h3{font-family:var(--overskrift);font-size:1.5rem;margin:0 0 8px}
+.gs-svakest p{margin:4px 0 0}
+.gs-topp3{font-size:.95rem;color:var(--tekst-dempet)}
+.gs-tabell{overflow-x:auto}
+.gs-tabell table{width:100%;border-collapse:collapse;font-size:1rem}
+.gs-tabell th,.gs-tabell td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--linje);vertical-align:top}
+.gs-tabell thead th{font-size:.875rem;color:var(--tekst-dempet);font-weight:600}
+.gs-tabell tbody th{font-weight:400}
+.gs-tabell td{font-weight:600;white-space:nowrap}
+.gs-tabell .gs-bra{color:var(--gs-bra)}
+.gs-tabell .gs-svak{color:var(--feil)}
+.gs-gruppe th{padding-top:20px;font-family:var(--overskrift);font-weight:600;font-size:1.1rem;border-bottom:1px solid var(--tekst)}
+.gs-tips{margin:12px 0 0}
+.gs-notis{margin:16px 0 0;font-size:.95rem;color:var(--tekst-dempet);border-left:3px solid var(--linje);padding-left:12px}
+.gs-ring{margin-top:32px;padding:24px;border:2px solid var(--tekst);background:var(--flate)}
+.gs-ring h2{font-size:1.5rem;margin:0 0 8px}
+.gs-ring h2:focus{outline:none}
+.gs-rad{display:flex;gap:8px;flex-wrap:wrap}
+.gs-rad input{flex:1 1 12rem;width:auto}
+.gs-rad .knapp{margin:0}
+
+@media (max-width:600px){
+  .gs-skjema{padding:16px}
+  /* Tabellen blir kort: søket over, kart og vanlige søk side om side under. */
+  .gs-tabell thead{display:none}
+  .gs-tabell tbody tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--linje)}
+  .gs-tabell tbody tr>*{min-width:0}
+  .gs-tabell tbody th,.gs-tabell td{border:0}
+  .gs-tabell tbody th{grid-column:1 / -1;font-weight:600;padding-bottom:0}
+  .gs-tabell td{white-space:normal;padding-top:4px}
+  .gs-tabell td::before{content:attr(data-navn);display:block;font-size:.8rem;font-weight:400;color:var(--tekst-dempet)}
+  .gs-tabell tr.gs-gruppe{display:block;border:0}
+}

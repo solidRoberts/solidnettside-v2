@@ -62,6 +62,16 @@ h1 em { color: var(--accent); }
 .ingress { font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.5; max-width: 34ch; margin-top: 1.5rem; animation: tone .5s .25s both; }
 .handling { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.4rem; margin-top: 2rem; animation: tone .5s .32s both; }
 .tlf { font-weight: 600; }
+/* Google-sjekken rett i toppen (7.12.2026): et søkefelt som sender til /google-sjekk?navn=… */
+.hero-sjekk { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--line); max-width: 34rem; animation: tone .5s .4s both; }
+.hs-tittel { font: 600 1.2rem/1.3 var(--f-tittel); margin-bottom: .6rem; }
+.hs-tittel em { color: var(--accent); }
+.hs-rad { display: flex; border: 1.5px solid var(--ink); border-radius: 3px; background: var(--kort); }
+.hs-rad:focus-within { outline: 3px solid var(--fokus); outline-offset: 2px; }
+.hs-rad input { flex: 1 1 auto; min-width: 0; min-height: 48px; padding: .6rem .85rem; border: 0; background: transparent; font: inherit; color: var(--ink); }
+.hs-rad input:focus { outline: none; }
+.hs-rad .knapp { border: 0; border-left: 1.5px solid var(--ink); border-radius: 0; white-space: nowrap; }
+.hs-tekst { font-size: .95rem; color: var(--muted); margin-top: .5rem; }
 @keyframes tone { from { opacity: 0; transform: translateY(8px); } }
 
 .hero-fig { position: relative; }

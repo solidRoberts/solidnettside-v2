@@ -25,7 +25,7 @@
 <link rel="icon" href="/assets/img/favicon.svg?v=7385cdf2ff" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=92667b61b1">
 <link rel="preload" href="/assets/fonts/source-serif-4-latin-wght-normal.woff2?v=f80eac9930" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/forside-a.css?v=6b96a57870">
+<link rel="stylesheet" href="/assets/css/forside-a.css?v=1acc3256e4">
 <script src="/assets/js/samtykke.js?v=1cff279ba7" defer></script>
 <script src="/assets/js/forside-a.js?v=ca10854f82" defer></script>
 <script src="/assets/js/skjema.js?v=77895cd592" defer></script>
@@ -37,12 +37,12 @@
 <nav class="sprakvelger" aria-label="Språk / Language"><div class="beholder"><ul><li><a href="/" lang="nb" hreflang="nb" aria-current="true">Norsk</a></li><li><a href="/en" lang="en" hreflang="en">English</a></li></ul></div></nav>
 <header class="topp" id="topp">
   <a class="logo" href="/"><img src="/assets/img/logo-ensfarget.png?v=99510bd74b" alt="Solid Marketing – til forsiden" width="480" height="180"></a>
-  <nav class="meny" aria-label="Hovedmeny"><a href="#tjenester">Tjenester</a><a href="#priser">Priser</a><a href="#prosjekter">Prosjekter</a><a href="/artikler">Artikler</a><a href="#om">Om oss</a><a href="#kontakt">Kontakt</a></nav>
+  <nav class="meny" aria-label="Hovedmeny"><a href="#tjenester">Tjenester</a><a href="#priser">Priser</a><a href="#prosjekter">Prosjekter</a><a href="/google-sjekk">Google-sjekk</a><a href="/artikler">Artikler</a><a href="#om">Om oss</a><a href="#kontakt">Kontakt</a></nav>
   <a class="topp-tlf" href="tel:+4798831492"><span class="sr">Ring </span>988 31 492</a>
   <a class="knapp knapp-fylt topp-knapp" href="#kontakt">Bli ringt opp</a>
   <details class="mobilmeny">
     <summary>Meny</summary>
-    <nav aria-label="Meny på mobil"><a href="#tjenester">Tjenester</a><a href="#priser">Priser</a><a href="#prosjekter">Prosjekter</a><a href="/artikler">Artikler</a><a href="#om">Om oss</a><a href="#kontakt">Kontakt</a></nav>
+    <nav aria-label="Meny på mobil"><a href="#tjenester">Tjenester</a><a href="#priser">Priser</a><a href="#prosjekter">Prosjekter</a><a href="/google-sjekk">Google-sjekk</a><a href="/artikler">Artikler</a><a href="#om">Om oss</a><a href="#kontakt">Kontakt</a></nav>
   </details>
 </header>
 <main id="innhold" tabindex="-1">
@@ -63,6 +63,15 @@
       <h1 id="h-topp"><span class="o"><span>Markedsføring</span></span> <span class="o"><span>for</span></span> <span class="o"><span>små</span></span> <span class="o"><span>bedrifter</span></span> <span class="o"><span>i</span></span> <em class="o"><span>Oslo og Akershus</span></em></h1>
       <p class="ingress">Roberts lager annonsene, videoene og nettsiden din. Fast pris fra 3&nbsp;990&nbsp;kr i måneden, uten bindingstid.</p>
       <p class="handling"><a class="knapp knapp-fylt" href="#kontakt">Bli ringt opp av Roberts</a> <a class="tlf" href="tel:+4798831492">eller ring 988&nbsp;31&nbsp;492</a></p>
+      <form class="hero-sjekk" action="/google-sjekk" method="get" role="search" aria-labelledby="hs-tittel">
+        <p class="hs-tittel" id="hs-tittel">Hvor havner <em>bedriften din</em> på Google?</p>
+        <div class="hs-rad">
+          <label class="sr" for="hs-navn">Navnet på bedriften din</label>
+          <input id="hs-navn" name="navn" autocomplete="organization" placeholder="Skriv navnet på bedriften" required>
+          <button type="submit" class="knapp">Sjekk gratis</button>
+        </div>
+        <p class="hs-tekst">Se plassen deres i Google-kartet og i vanlige søk, også i nabostedene.</p>
+      </form>
     </div>
     <div class="hero-fig"><div class="tre merke" id="merke" data-tre="/assets/js/3d.js?v=fe32cd6461"><svg class="reserve" data-diagram="merke" role="img" aria-label="Solid-merket" viewBox="0 0 293 424"><path fill="#14213D" d="M147 0 0 85v173l147 85v-87l-73-42v-86l73-42z"/><path fill="#3E4A63" d="M147 86l146 84v170l-146 84v-84l73-42v-84l-73-42z"/><path fill="#14213D" d="M193 29l55 32v63l-55-32z"/></svg></div></div>
   </section>
@@ -173,7 +182,7 @@
 
   <section class="seksjon" id="sporsmal" aria-labelledby="s-tittel">
     <header class="s-hode" data-vis><span class="s-nr">08</span><h2 id="s-tittel">Det folk <em>spør om</em></h2></header>
-    <div class="faq"><details><summary>Hva gjør Solid Marketing?</summary><p>Vi hjelper små bedrifter med å få flere kunder. Det gjør vi med annonser på Facebook, Instagram og Google, og med nettsider som gjør besøkende om til kunder. Du kan velge én av delene eller begge.</p></details><details><summary>Lager dere også nettsider?</summary><p>Ja. Vi lager nettsider for alle typer små bedrifter, fra håndverkere til bakerier og salonger. Nettsiden kan stå alene eller jobbe sammen med annonsene. Da lander de som klikker, på en side som er laget for å ta kontakt. <a href="/nettsider">Les mer om nettsidene vi lager</a>.</p></details><details><summary>Hvor holder dere til?</summary><p>Vi holder til i Fjerdingby i Rælingen og tar oppdrag i hele Oslo og Akershus, også i Lillestrøm, Lørenskog og resten av Romerike.</p></details><details><summary>Hva koster det å jobbe med dere?</summary><p>Alt i ett-pakkene med annonser, videoer og nettside koster 3 990, 6 990 eller 19 900 kr i måneden. Bare markedsføring koster fra 3 490 kr i måneden, og bare nettside fra 6 900 kr. Annonsebudsjettet kommer i tillegg. <a href="/priser">Se hva som er med i hver pakke</a>.</p></details><details><summary>Hvordan kommer jeg i gang?</summary><p>Legg igjen navn og telefonnummer, så ringer Roberts deg og avtaler et gratis strategimøte på 30 minutter. Du kan også ringe direkte. Vi svarer innen samme arbeidsdag. <a href="/kontakt#book">Bli ringt opp eller finn telefonnummeret vårt</a>.</p></details></div>
+    <div class="faq"><details><summary>Hva gjør Solid Marketing?</summary><p>Vi hjelper små bedrifter med å få flere kunder. Det gjør vi med annonser på Facebook, Instagram og Google, og med nettsider som gjør besøkende om til kunder. Du kan velge én av delene eller begge.</p></details><details><summary>Lager dere også nettsider?</summary><p>Ja. Vi lager nettsider for alle typer små bedrifter, fra håndverkere til bakerier og salonger. Nettsiden kan stå alene eller jobbe sammen med annonsene. Da lander de som klikker, på en side som er laget for å ta kontakt. <a href="/nettsider">Les mer om nettsidene vi lager</a>.</p></details><details><summary>Hvor holder dere til?</summary><p>Vi holder til i Fjerdingby i Rælingen og tar oppdrag i hele Oslo og Akershus, også i <a href="/markedsforing-lillestrom">Lillestrøm</a>, <a href="/markedsforing-lorenskog">Lørenskog</a> og resten av Romerike.</p></details><details><summary>Hva koster det å jobbe med dere?</summary><p>Alt i ett-pakkene med annonser, videoer og nettside koster 3 990, 6 990 eller 19 900 kr i måneden. Bare markedsføring koster fra 3 490 kr i måneden, og bare nettside fra 6 900 kr. Annonsebudsjettet kommer i tillegg. <a href="/priser">Se hva som er med i hver pakke</a>.</p></details><details><summary>Hvordan kommer jeg i gang?</summary><p>Legg igjen navn og telefonnummer, så ringer Roberts deg og avtaler et gratis strategimøte på 30 minutter. Du kan også ringe direkte. Vi svarer innen samme arbeidsdag. <a href="/kontakt#book">Bli ringt opp eller finn telefonnummeret vårt</a>.</p></details></div>
   </section>
 
   <section class="seksjon kontakt" id="kontakt" aria-labelledby="k-tittel">
@@ -198,7 +207,7 @@
 </div>
 <nav class="sidebunn-nav" id="bunnmeny" aria-labelledby="bunnmeny-tittel" tabindex="-1">
 <h2 class="sidebunn-tittel" id="bunnmeny-tittel">Sider</h2>
-<ul><li><a href="/meta-annonser">Annonser</a></li><li><a href="/nettsider">Nettsider</a></li><li><a href="/priser">Priser</a></li><li><a href="/prosjekter">Prosjekter</a></li><li><a href="/annonsekalkulator">Annonsekalkulator</a></li><li><a href="/artikler">Artikler</a></li><li><a href="/om-oss">Om oss</a></li><li><a href="/kontakt">Kontakt</a></li><li><a href="/personvern">Personvern</a></li></ul>
+<ul><li><a href="/meta-annonser">Annonser</a></li><li><a href="/nettsider">Nettsider</a></li><li><a href="/priser">Priser</a></li><li><a href="/prosjekter">Prosjekter</a></li><li><a href="/annonsekalkulator">Annonsekalkulator</a></li><li><a href="/google-sjekk">Gratis Google-sjekk</a></li><li><a href="/artikler">Artikler</a></li><li><a href="/om-oss">Om oss</a></li><li><a href="/markedsforing-lillestrom">Markedsføring i Lillestrøm</a></li><li><a href="/markedsforing-lorenskog">Markedsføring i Lørenskog</a></li><li><a href="/kontakt">Kontakt</a></li><li><a href="/personvern">Personvern</a></li></ul>
 </nav>
 <div class="sidebunn-kontakt">
 <h2 class="sidebunn-tittel">Kontakt oss</h2>
