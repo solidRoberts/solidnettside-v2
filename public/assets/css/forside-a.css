@@ -572,3 +572,52 @@ button.knapp { font: inherit; font-weight: 600; }
 .k-skjema .skjema { margin-top: 0; }
 .sidebunn { margin-top: 0; }
 .sidebunn h2 { font: 600 1.125rem var(--f-tittel); }
+
+/* Solid Wrapped 2026 «kommer snart» (7.12.2026, Roberts' ønske): flate Wrapped-farger fra karusellen
+   (solidmarketing-some/2026-solid-wrapped, utkast A), ingen gradienter. Bokstavene hopper inn, formene popper og svever,
+   båndet ruller. Alt står stille ved redusert bevegelse (regelen over). */
+@font-face { font-family: "Barlow Condensed"; src: url("/assets/fonts/barlow-condensed-latin-700-normal.woff2?v=05ba48a1a6") format("woff2"); font-weight: 700; font-display: swap; }
+.wrapped { position: relative; overflow: hidden; background: #1A1033; color: #fff; }
+.w-innhold { position: relative; z-index: 1; max-width: var(--maks); margin: 0 auto; padding: clamp(1.2rem, 3vw, 2rem) var(--kant) clamp(1rem, 2.5vw, 1.6rem); }
+.w-etikett { font: 800 .8rem/1 var(--f-tekst); letter-spacing: .16em; text-transform: uppercase; color: #C6F432; animation: w-inn .45s .05s both; }
+.w-tittel { display: flex; flex-wrap: wrap; align-items: center; gap: .15em .35em; margin-top: .4rem; font: 700 clamp(3.4rem, 11vw, 7.5rem)/.85 "Barlow Condensed", var(--f-tekst); letter-spacing: -.01em; }
+.w-ord span { display: inline-block; animation: w-hopp .6s cubic-bezier(.3, 1.6, .5, 1) both; }
+.w-ord span:nth-child(1) { animation-delay: 150ms; }
+.w-ord span:nth-child(2) { animation-delay: 220ms; }
+.w-ord span:nth-child(3) { animation-delay: 290ms; }
+.w-ord span:nth-child(4) { animation-delay: 360ms; }
+.w-ord span:nth-child(5) { animation-delay: 430ms; }
+.w-ord span:nth-child(6) { animation-delay: 500ms; }
+.w-ord span:nth-child(7) { animation-delay: 570ms; }
+.w-ord span:nth-child(5n+1) { color: #FF5A36; } .w-ord span:nth-child(5n+2) { color: #C6F432; } .w-ord span:nth-child(5n+3) { color: #FFB3D9; }
+.w-ord span:nth-child(5n+4) { color: #FFE14D; } .w-ord span:nth-child(5n) { color: #fff; }
+.w-snart { font: 800 clamp(.95rem, 2.2vw, 1.3rem)/1 var(--f-tekst); letter-spacing: .02em; text-transform: uppercase; background: #FFE14D; color: #1A1033; padding: .6em 1.05em; border-radius: 99px; rotate: -5deg; animation: w-stempel .5s .75s cubic-bezier(.3, 1.6, .5, 1) both, w-puls 1.6s 1.4s ease-in-out infinite; }
+.w-tekst { margin-top: .8rem; max-width: 34rem; font-size: 1.02rem; animation: w-inn .45s .9s both; }
+.w-tekst a { color: #C6F432; font-weight: 700; text-underline-offset: 3px; }
+.w-tekst a:hover { color: #FFE14D; }
+.w-former { position: absolute; inset: 0 0 2.2rem; pointer-events: none; }
+.w-former i { position: absolute; border-radius: 50%; animation: w-pop .6s cubic-bezier(.3, 1.6, .5, 1) both, w-sveve 5s ease-in-out infinite alternate; }
+.w-former .f1 { width: 280px; height: 280px; right: -80px; top: -110px; background: #FF5A36; animation-delay: .3s, 1s; }
+.w-former .f2 { width: 130px; height: 130px; right: 190px; bottom: -60px; background: #C6F432; animation-delay: .45s, 1.6s; }
+.w-former .f3 { width: 74px; height: 74px; right: 230px; top: 26px; background: #FFB3D9; animation-delay: .6s, .8s; }
+.w-former .f4 { width: 170px; height: 170px; right: 360px; top: -70px; border: 24px solid #5B2BE0; animation-delay: .5s, 2s; }
+.w-former .f5 { width: 42px; height: 42px; right: 46px; bottom: 34px; background: #FFE14D; animation-delay: .75s, 1.2s; }
+.w-band { position: relative; z-index: 1; overflow: hidden; white-space: nowrap; background: #C6F432; color: #1A1033; padding: .55rem 0; font: 700 1.1rem/1 "Barlow Condensed", var(--f-tekst); letter-spacing: .08em; text-transform: uppercase; }
+.w-band span { display: inline-block; animation: w-rull 26s linear infinite; }
+@keyframes w-inn { from { opacity: 0; transform: translateY(10px); } }
+@keyframes w-hopp { from { opacity: 0; transform: translateY(.5em) scale(.3) rotate(-14deg); } }
+@keyframes w-stempel { from { opacity: 0; transform: scale(2.2); } }
+@keyframes w-puls { 50% { transform: scale(1.07); } }
+@keyframes w-pop { from { scale: 0; } }
+@keyframes w-sveve { to { translate: 0 -16px; } }
+@keyframes w-rull { to { transform: translateX(-50%); } }
+@media (max-width: 900px) { .w-former .f4, .w-former .f3 { display: none; } }
+@media (max-width: 600px) {
+  .w-former .f1 { width: 150px; height: 150px; right: -60px; top: -70px; }
+  .w-former .f2, .w-former .f5 { display: none; }
+}
+
+/* Snurr-grafen: de tre pop-upene som felt bak kurven, den siste i blått. */
+.graf .faser rect { fill: rgba(20,33,61,.05); stroke: var(--kort); stroke-width: 3; }
+.graf .faser rect.siste { fill: rgba(36,66,196,.1); }
+.graf .faser text { font: 600 12px var(--f-tekst); fill: var(--muted); }
