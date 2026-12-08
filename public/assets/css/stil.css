@@ -801,3 +801,15 @@ figcaption{margin-top:12px;font-size:.95rem;line-height:1.5;color:var(--tekst-de
   ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
   .sidetopp::after{display:none}
 }
+
+/* Søkefelt til Google-sjekken i forsidetoppen (engelsk forside; den norske har sitt eget i forside-a.css) */
+.hero-sjekk{margin-top:32px;padding-top:20px;border-top:1px solid var(--linje);max-width:34rem}
+.hs-tittel{font:600 1.2rem/1.3 var(--overskrift);margin:0 0 10px}
+.hs-tittel em{font-style:italic;font-weight:400;color:var(--blaa)}
+.hs-rad{display:flex;border:1.5px solid var(--tekst);border-radius:3px;background:var(--flate)}
+.hs-rad:focus-within{outline:3px solid var(--aksent);outline-offset:2px}
+.hs-rad>*{min-width:0}
+.hs-rad input{flex:1 1 auto;min-height:48px;padding:10px 14px;border:0;background:transparent;font:inherit;color:var(--tekst)}
+.hs-rad input:focus{outline:none}
+.hs-rad .knapp{border:0;border-left:1.5px solid var(--tekst);border-radius:0;white-space:nowrap}
+.hs-tekst{font-size:.95rem;color:var(--tekst-dempet);margin:8px 0 0}
