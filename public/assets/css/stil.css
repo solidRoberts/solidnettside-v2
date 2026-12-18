@@ -115,7 +115,11 @@ button.knapp{font:inherit;font-weight:600;font-size:1rem}
 .ringlinje a{font-weight:600;white-space:nowrap}
 
 /* ---------------------------------------------------------------- Språkvelger (smal linje over headeren) */
-.sprakvelger{border-bottom:1px solid var(--linje);background:var(--bakgrunn);font-size:.95rem;line-height:1.2}
+.topplinje{border-bottom:1px solid var(--linje);background:var(--bakgrunn);font-size:.95rem;line-height:1.2}
+.topplinje .beholder{display:flex;justify-content:flex-end;align-items:center;gap:12px}
+.logg-inn{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border:1px solid var(--aksent);border-radius:2px;color:var(--tekst);font-weight:600;text-decoration:none;white-space:nowrap}
+.logg-inn:hover{background:var(--flate);color:var(--aksent-hover)}
+.logg-inn .ikon{width:18px;height:18px}
 .sprakvelger ul{list-style:none;margin:0;padding:0;display:flex;justify-content:flex-end;align-items:center}
 .sprakvelger li + li{border-left:1px solid var(--linje)}
 .sprakvelger a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;color:var(--tekst-dempet);text-decoration:none}
@@ -514,9 +518,19 @@ figcaption{margin-top:12px;font-size:.95rem;line-height:1.5;color:var(--tekst-de
 .kalk-app .eyebrow{font-size:.95rem}
 .seksjon--tekst .tekstboks{background:var(--bakgrunn)}
 
+/* ---------------------------------------------------------------- /logg-inn: to bokser side om side */
+.innlogging{display:grid;gap:24px}
+.innlogging>*{min-width:0}
+@media (min-width:760px){.innlogging{grid-template-columns:1fr 1fr}}
+.innlogging-boks{border:1px solid var(--linje);background:var(--flate);padding:32px}
+.seksjon--innlogging{padding-top:48px}
+.innlogging-boks h2{margin-bottom:16px}
+.innlogging-boks .handlinger{margin-top:24px}
+.innlogging-merknad{margin-top:20px;font-size:1rem;color:var(--tekst-dempet)}
+
 /* ---------------------------------------------------------------- Utskrift */
 @media print{
-  .sprakvelger,.sidetopp-knapper,.hovedmeny,.hopp-lenke,.sidebunn-nav{display:none!important}
+  .topplinje,.sidetopp-knapper,.hovedmeny,.hopp-lenke,.sidebunn-nav{display:none!important}
   .seksjon{padding:24px 0}
 }
 

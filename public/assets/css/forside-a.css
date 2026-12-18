@@ -474,7 +474,11 @@ a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 1px
 .beholder{max-width:calc(1200px + 2 * var(--marg));margin:0 auto;padding:0 var(--marg)}
 .ikon{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 /* ---------------------------------------------------------------- Språkvelger (smal linje over headeren) */
-.sprakvelger{border-bottom:1px solid var(--linje);background:var(--bakgrunn);font-size:.95rem;line-height:1.2}
+.topplinje{border-bottom:1px solid var(--linje);background:var(--bakgrunn);font-size:.95rem;line-height:1.2}
+.topplinje .beholder{display:flex;justify-content:flex-end;align-items:center;gap:12px}
+.logg-inn{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border:1px solid var(--aksent);border-radius:2px;color:var(--tekst);font-weight:600;text-decoration:none;white-space:nowrap}
+.logg-inn:hover{background:var(--flate);color:var(--aksent-hover)}
+.logg-inn .ikon{width:18px;height:18px}
 .sprakvelger ul{list-style:none;margin:0;padding:0;display:flex;justify-content:flex-end;align-items:center}
 .sprakvelger li + li{border-left:1px solid var(--linje)}
 .sprakvelger a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;color:var(--tekst-dempet);text-decoration:none}
@@ -582,50 +586,6 @@ button.knapp { font: inherit; font-weight: 600; }
 .k-skjema .skjema { margin-top: 0; }
 .sidebunn { margin-top: 0; }
 .sidebunn h2 { font: 600 1.125rem var(--f-tittel); }
-
-/* Solid Wrapped 2026 «ute nå» (7.12.2026, mindre og «bli med i 2027» fra 13.12, Roberts' ønske): flate Wrapped-farger fra karusellen
-   (solidmarketing-some/2026-solid-wrapped, utkast A), ingen gradienter. Bokstavene hopper inn, formene popper og svever,
-   båndet ruller. Alt står stille ved redusert bevegelse (regelen over). */
-@font-face { font-family: "Barlow Condensed"; src: url("/assets/fonts/barlow-condensed-latin-700-normal.woff2?v=05ba48a1a6") format("woff2"); font-weight: 700; font-display: swap; }
-.wrapped { position: relative; overflow: hidden; background: #1A1033; color: #fff; }
-.w-innhold { position: relative; z-index: 1; max-width: var(--maks); margin: 0 auto; padding: clamp(.8rem, 2vw, 1.2rem) var(--kant) clamp(.7rem, 1.8vw, 1rem); }
-.w-etikett { font: 800 .8rem/1 var(--f-tekst); letter-spacing: .16em; text-transform: uppercase; color: #C6F432; animation: w-inn .45s .05s both; }
-.w-tittel { display: flex; flex-wrap: wrap; align-items: center; gap: .15em .35em; margin-top: .4rem; font: 700 clamp(2.4rem, 7vw, 4.2rem)/.85 "Barlow Condensed", var(--f-tekst); letter-spacing: -.01em; }
-.w-ord span { display: inline-block; animation: w-hopp .6s cubic-bezier(.3, 1.6, .5, 1) both; }
-.w-ord span:nth-child(1) { animation-delay: 150ms; }
-.w-ord span:nth-child(2) { animation-delay: 220ms; }
-.w-ord span:nth-child(3) { animation-delay: 290ms; }
-.w-ord span:nth-child(4) { animation-delay: 360ms; }
-.w-ord span:nth-child(5) { animation-delay: 430ms; }
-.w-ord span:nth-child(6) { animation-delay: 500ms; }
-.w-ord span:nth-child(7) { animation-delay: 570ms; }
-.w-ord span:nth-child(5n+1) { color: #FF5A36; } .w-ord span:nth-child(5n+2) { color: #C6F432; } .w-ord span:nth-child(5n+3) { color: #FFB3D9; }
-.w-ord span:nth-child(5n+4) { color: #FFE14D; } .w-ord span:nth-child(5n) { color: #fff; }
-.w-snart { font: 800 clamp(.85rem, 1.8vw, 1.05rem)/1 var(--f-tekst); letter-spacing: .02em; text-transform: uppercase; background: #FFE14D; color: #1A1033; padding: .6em 1.05em; border-radius: 99px; rotate: -5deg; animation: w-stempel .5s .75s cubic-bezier(.3, 1.6, .5, 1) both, w-puls 1.6s 1.4s ease-in-out infinite; }
-.w-tekst { margin-top: .5rem; max-width: 40rem; font-size: .98rem; animation: w-inn .45s .9s both; }
-.w-tekst a { color: #C6F432; font-weight: 700; text-underline-offset: 3px; }
-.w-tekst a:hover { color: #FFE14D; }
-.w-former { position: absolute; inset: 0 0 2.2rem; pointer-events: none; }
-.w-former i { position: absolute; border-radius: 50%; animation: w-pop .6s cubic-bezier(.3, 1.6, .5, 1) both, w-sveve 5s ease-in-out infinite alternate; }
-.w-former .f1 { width: 190px; height: 190px; right: -60px; top: -80px; background: #FF5A36; animation-delay: .3s, 1s; }
-.w-former .f2 { width: 90px; height: 90px; right: 150px; bottom: -50px; background: #C6F432; animation-delay: .45s, 1.6s; }
-.w-former .f3 { width: 50px; height: 50px; right: 190px; top: 18px; background: #FFB3D9; animation-delay: .6s, .8s; }
-.w-former .f4 { width: 120px; height: 120px; right: 290px; top: -55px; border: 18px solid #5B2BE0; animation-delay: .5s, 2s; }
-.w-former .f5 { width: 32px; height: 32px; right: 40px; bottom: 26px; background: #FFE14D; animation-delay: .75s, 1.2s; }
-.w-band { position: relative; z-index: 1; overflow: hidden; white-space: nowrap; background: #C6F432; color: #1A1033; padding: .4rem 0; font: 700 1rem/1 "Barlow Condensed", var(--f-tekst); letter-spacing: .08em; text-transform: uppercase; }
-.w-band span { display: inline-block; animation: w-rull 26s linear infinite; }
-@keyframes w-inn { from { opacity: 0; transform: translateY(10px); } }
-@keyframes w-hopp { from { opacity: 0; transform: translateY(.5em) scale(.3) rotate(-14deg); } }
-@keyframes w-stempel { from { opacity: 0; transform: scale(2.2); } }
-@keyframes w-puls { 50% { transform: scale(1.07); } }
-@keyframes w-pop { from { scale: 0; } }
-@keyframes w-sveve { to { translate: 0 -16px; } }
-@keyframes w-rull { to { transform: translateX(-50%); } }
-@media (max-width: 900px) { .w-former .f4, .w-former .f3 { display: none; } }
-@media (max-width: 600px) {
-  .w-former .f1 { width: 110px; height: 110px; right: -45px; top: -50px; }
-  .w-former .f2, .w-former .f5 { display: none; }
-}
 
 /* Snurr-grafen: de tre pop-upene som felt bak kurven, den siste i blått. */
 .graf .faser rect { fill: rgba(20,33,61,.05); stroke: var(--kort); stroke-width: 3; }
