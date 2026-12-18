@@ -80,11 +80,11 @@ h1 em { color: var(--accent); }
 .hero-fig figcaption { font-size: .85rem; color: var(--muted); text-align: center; border-top: 1px solid var(--line); padding-top: .6rem; max-width: 460px; margin: 0 auto; font-variant-numeric: tabular-nums; }
 .merke canvas { cursor: grab; }
 .merke canvas:active { cursor: grabbing; }
+/* Mobil (18.12.2026): uten 3D-merket (forside.js laster det ikke her) og uten ordanimasjonen i H1, så teksten og Google-sjekken kommer rett opp. */
 @media (max-width: 760px) {
   .hero { grid-template-columns: 1fr; padding-top: 1.5rem; }
-  .merke { aspect-ratio: 16 / 10; max-width: none; }
-  .merke .reserve { inset: 6% 38% 8%; width: 24%; }
-  .hero-fig figcaption { display: none; }
+  .hero-fig { display: none; }
+  h1 .o > span { animation: none; }
 }
 
 /* Stripe med korte fakta */

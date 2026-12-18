@@ -13,6 +13,17 @@
 (function () {
   'use strict';
 
+  // ?navn=… (bedriftsnavnet fra forsiden til Google-sjekken) fjernes fra adressen før pikselen kan sende PageView,
+  // som tar med adressen. Dette skriptet kjører før alle andre (defer, først i <head>), så det må skje her.
+  // Verdien flyttes til history.state, der google-sjekk.js henter den.
+  var sok = new URLSearchParams(location.search);
+  if (sok.has('navn')) {
+    var navnFraAdresse = sok.get('navn');
+    sok.delete('navn');
+    var resten = sok.toString();
+    history.replaceState({ navn: navnFraAdresse }, '', location.pathname + (resten ? '?' + resten : '') + location.hash);
+  }
+
   var NOKKEL = 'sm_samtykke';
   var VERSJON = 1;
   var MAKS_ALDER_MS = 365 * 24 * 60 * 60 * 1000;

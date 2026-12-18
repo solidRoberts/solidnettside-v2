@@ -204,7 +204,8 @@
       .then(function () { knapp.disabled = false; knapp.textContent = T.knapp; });
   });
 
-  // Fra søkefeltet på forsiden: /google-sjekk?navn=… (og /en/google-check?navn=…)
-  var fraForsiden = new URLSearchParams(location.search).get('navn');
-  if (fraForsiden) { navn.value = fraForsiden.slice(0, 80); slaaOpp(); }
+  // Fra søkefeltet på forsiden: /google-sjekk?navn=… (og /en/google-check?navn=…). samtykke.js har allerede flyttet
+  // verdien fra adressen til history.state (før Meta-pikselen); adressen leses bare hvis det skriptet ikke kjørte.
+  var fraForsiden = (history.state && history.state.navn) || new URLSearchParams(location.search).get('navn');
+  if (fraForsiden) { navn.value = String(fraForsiden).slice(0, 80); slaaOpp(); }
 })();

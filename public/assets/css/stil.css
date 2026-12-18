@@ -176,7 +176,8 @@ button.knapp{font:inherit;font-weight:600;font-size:1rem}
   .knapp-topp{width:auto;margin:0}
 }
 
-/* Menyen har seks punkter: ord skal aldri brekke, og mellomrommene er litt mindre på mellomstore skjermer. */@media (min-width:960px){.menylenke,.knapp-topp{white-space:nowrap}}@media (min-width:960px) and (max-width:1199px){.menyliste{gap:18px}.hovedmeny{gap:20px}}
+/* Menyen har åtte punkter (Google-sjekk fra 18.12.2026): ord skal aldri brekke, og mellomrommene er litt mindre på mellomstore skjermer.
+   Målt på /priser: med 18px mellomrom ved 960px ble logoen klemt til 39px bredde, med 12px og 16px tekst får den full bredde. */@media (min-width:960px){.menylenke,.knapp-topp{white-space:nowrap}}@media (min-width:960px) and (max-width:1199px){.menyliste{gap:18px}.hovedmeny{gap:20px}}@media (min-width:960px) and (max-width:1099px){.menyliste{gap:12px}.hovedmeny{gap:16px}.menylenke{font-size:1rem}}
 /* Telefonnummeret som tekst ytterst til høyre i headeren, bare der det får plass på én rad (under det har
    headeren «Ring»-knappen, eller menyen og «Book»). Ingen fylt knapp. */
 .topp-tlf{display:none}
@@ -195,6 +196,8 @@ button.knapp{font:inherit;font-weight:600;font-size:1rem}
 .brodsmuler li{display:inline-flex;align-items:center}
 .brodsmuler li + li::before{content:"/";content:"/" / "";margin:0 .6rem;color:var(--tekst-dempet)}
 .brodsmuler a{display:inline-flex;align-items:center;min-height:44px}
+/* Mobil (18.12.2026): brødsmulene skjules (BreadcrumbList i JSON-LD står), og H1 kommer høyere opp (.sidehode under). */
+@media (max-width:600px){.brodsmuler{display:none}}
 
 /* ---------------------------------------------------------------- Seksjoner */
 .seksjon{padding:var(--luft) 0}
@@ -222,6 +225,7 @@ figcaption{margin-top:12px;font-size:.95rem;line-height:1.5;color:var(--tekst-de
 .artikkel-linje a{color:inherit}
 .sidehode-bilde img{width:100%;border:1px solid var(--linje)}
 .sidehode + .seksjon{border-top:0}
+@media (max-width:600px){.sidehode{padding-top:24px}}
 @media (min-width:960px){
   .sidehode{padding-top:48px}
   .sidehode--med-bilde .sidehode-rutenett{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center}
@@ -419,6 +423,8 @@ figcaption{margin-top:12px;font-size:.95rem;line-height:1.5;color:var(--tekst-de
 .ring-navn{font-size:1.25rem}
 .ring-tlf{display:inline-flex;align-items:center;min-height:48px;font-family:var(--overskrift);font-weight:600;font-size:1.875rem;white-space:nowrap}
 .ring-epost{display:flex;align-items:center;min-height:44px}
+/* Mobil og nettbrett (18.12.2026): skjemaet først, telefonnumrene rett under. */
+@media (max-width:959px){.skjemadel{order:-1}}
 @media (min-width:960px){
   .kontaktvalg{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start}
   .ring-direkte{grid-column:1 / span 4}
@@ -518,15 +524,6 @@ figcaption{margin-top:12px;font-size:.95rem;line-height:1.5;color:var(--tekst-de
 .kalk-app .eyebrow{font-size:.95rem}
 .seksjon--tekst .tekstboks{background:var(--bakgrunn)}
 
-/* ---------------------------------------------------------------- /logg-inn: to bokser side om side */
-.innlogging{display:grid;gap:24px}
-.innlogging>*{min-width:0}
-@media (min-width:760px){.innlogging{grid-template-columns:1fr 1fr}}
-.innlogging-boks{border:1px solid var(--linje);background:var(--flate);padding:32px}
-.seksjon--innlogging{padding-top:48px}
-.innlogging-boks h2{margin-bottom:16px}
-.innlogging-boks .handlinger{margin-top:24px}
-.innlogging-merknad{margin-top:20px;font-size:1rem;color:var(--tekst-dempet)}
 
 /* ---------------------------------------------------------------- Utskrift */
 @media print{
