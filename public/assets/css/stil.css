@@ -592,7 +592,10 @@ figcaption{margin-top:12px;font-size:.95rem;line-height:1.5;color:var(--tekst-de
 
 /* Videoer vi har laget: tre (eller flere) stående videoer side om side */
 .eksempler--rad{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:32px;margin-top:0}
-.eksempler--rad .eksempel video{max-width:300px}
+.eksempler--rad .eksempel video,.eksempler--rad .eksempel img{max-width:300px}
+/* Seks eller flere (Snurr og Søtt): fire i bredden på PC, to på mobil (ellers blir siden veldig lang) */
+.eksempler--rad:has(>:nth-child(6)){grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+@media (max-width:619px){.eksempler--rad:has(>:nth-child(6)){grid-template-columns:1fr 1fr;gap:24px 16px}}
 
 /* Forsiden og /priser: ekte omtale fra Google + kundene våre. Lys flate, logoene i farger på hvite felt (ingen runde hjørner). */
 .seksjon--bevis{padding-top:56px;padding-bottom:56px;background:var(--flate)}
